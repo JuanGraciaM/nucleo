@@ -5,8 +5,8 @@
  --turquoise:#22B8AD; --surf:#8DDCB2; --fiesta:#F15D50; --daphne:#7BBDE8;
  --butter:#F4CF62; --shell:#F3A0AD; --tangerine:#EF914D; --lavender:#BA9BD8; --sherwood:#397D64;
  --accent-ink:#075B55; --font-ui:Manrope,system-ui,sans-serif;
- /* Confirmar familia exacta de Blues Limousine antes de publicar. */
- --font-display:var(--font-ui);
+ /* Shrikhand: familia display confirmada en Blues Limousine. */
+ --font-display:'Shrikhand',Georgia,serif;
  --radius-card:16px; --radius-control:12px;
 }
 :root[data-theme="dark"] {
