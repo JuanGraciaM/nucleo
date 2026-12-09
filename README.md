@@ -4,7 +4,7 @@ Aplicación privada de planificación personal y seguimiento de objetivos.
 
 ## Alcance acordado
 - PWA para iPhone y escritorio, con modo claro, oscuro y automático.
-- Semana (lunes a domingo, zona America/Argentina/Buenos_Aires), pendientes generales, selección múltiple, tareas y subtareas, categorías editables, objetivos y diez núcleos.
+- Semana (lunes a domingo, zona America/Argentina/Buenos_Aires), pendientes generales, selección múltiple, tareas y subtareas, categorías editables, objetivos y nueve núcleos.
 - Traslado de tareas abiertas sin perder la asignación histórica; recurrencias con una instancia por período.
 - Historial, notas y resultados de tareas, métricas de reflexiones, exportación y restauración.
 - Google Calendar opcional para compromisos con horario; almacenar el identificador del evento y evitar duplicados.
