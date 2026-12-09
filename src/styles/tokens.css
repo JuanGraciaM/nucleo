@@ -1,0 +1,20 @@
+/* Núcleo: identidad retro contemporánea. Sin datos personales. */
+:root {
+ color-scheme: light;
+ --bg:#F5F1E8; --surface:#FFFCF6; --text:#24221F; --muted:#6C645D; --border:#D8CEC3;
+ --turquoise:#22B8AD; --surf:#8DDCB2; --fiesta:#F15D50; --daphne:#7BBDE8;
+ --butter:#F4CF62; --shell:#F3A0AD; --tangerine:#EF914D; --lavender:#BA9BD8; --sherwood:#397D64;
+ --accent-ink:#075B55; --font-ui:Manrope,system-ui,sans-serif;
+ /* Confirmar familia exacta de Blues Limousine antes de publicar. */
+ --font-display:var(--font-ui);
+ --radius-card:16px; --radius-control:12px;
+}
+:root[data-theme="dark"] {
+ color-scheme:dark;
+ --bg:#151413; --surface:#242220; --text:#F5F1E8; --muted:#B8ADA2; --border:#3A332D; --accent-ink:#8DDCB2;
+}
+@media(prefers-color-scheme:dark) {
+ :root:not([data-theme="light"]):not([data-theme="dark"]) {
+ color-scheme:dark; --bg:#151413; --surface:#242220; --text:#F5F1E8; --muted:#B8ADA2; --border:#3A332D; --accent-ink:#8DDCB2;
+ }
+}
