@@ -1,6 +1,6 @@
 'use strict';
 // Cache only public, versioned UI assets. Never cache Auth, API requests or personal data.
-const CACHE='nucleo-shell-v0.4.0';
+const CACHE='nucleo-shell-v0.5.0';
 const assets=['./','./index.html','./app.js','./app.css','./src/styles/tokens.css','./icon.svg','./brand.svg','./icon-180.png','./icon-192.png','./icon-512.png','./manifest.webmanifest'];
 const urls=new Set(assets.map(x=>new URL(x,self.registration.scope).href));
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(assets)).then(()=>self.skipWaiting())));
